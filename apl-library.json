@@ -1,20 +1,20 @@
 {
-  "name": "yeptris",
-  "package": "yeptris",
-  "version": "1.0.0",
-  "title": "مكتبة yeptris — مكتبة yeptris للغة APL للغة APL",
-  "description": "مكتبة yeptris للغة APL. كلمات عربية للغة APL تلف حزمة yeptris.",
-  "entry": "yeptris_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yeptris"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yeptris"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yeptris"
+ "name": "yeptris",
+ "package": "yeptris",
+ "version": "1.0.0",
+ "title": "مكتبة yeptris للغة APL",
+ "description": "مكتبة yeptris للغة APL. كلمات عربية للغة APL تلف حزمة yeptris.",
+ "entry": "yeptris_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yeptris"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yeptris"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yeptris"
 }
