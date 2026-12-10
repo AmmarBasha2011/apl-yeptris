@@ -3,7 +3,7 @@
  "package": "yeptris",
  "version": "1.0.0",
  "title": "مكتبة yeptris للغة APL",
- "description": "مكتبة yeptris للغة APL. كلمات عربية للغة APL تلف حزمة yeptris.",
+ "description": "قراءة YAML بسرعة عبر ربط FFI بأسماء عربية: الأحداث والخطّة.",
  "entry": "yeptris_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
